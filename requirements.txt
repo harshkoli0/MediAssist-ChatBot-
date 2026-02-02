@@ -1,0 +1,21 @@
+# UI
+streamlit
+
+# Core LangChain
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# Embeddings (Hugging Face)
+langchain-huggingface
+sentence-transformers
+
+# Vector Store
+faiss-cpu
+# LLM Providers
+langchain-groq
+# Utilities
+numpy
+pandas
+tqdm
